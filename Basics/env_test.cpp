@@ -9,7 +9,7 @@ int main() {
     // Sort the scores to find the highest
     std::sort(logic_scores.begin(), logic_scores.end());
 
-    std::cout << "C++ Environment Verified for the Siege." << std::endl;
+    std::cout << "C++ Environment Verified." << std::endl;
     std::cout << "Sorted Logic Scores: ";
     for(int score : logic_scores) {
         std::cout << score << " ";
